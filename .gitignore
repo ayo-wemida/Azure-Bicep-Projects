@@ -1,0 +1,44 @@
+# Compiled ARM templates generated from Bicep
+main.json
+**/vnet.json
+
+# Environment-specific local configuration
+.env
+.env.*
+*.local
+.azure/
+
+# Deployment parameter and secret files
+*.parameters.json
+*.secrets.json
+*.secret.json
+*secret*
+*password*
+*credential*
+*.pfx
+*.p12
+*.pem
+*.key
+*.pub
+
+# Logs and temporary files
+*.log
+*.tmp
+*.temp
+~$*
+
+# Editor and IDE files
+.vscode/
+.idea/
+*.code-workspace
+
+# Operating system metadata
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# Copilot workspace memory
+.github/copilot-memories.jsonl
+
+# Personal planning and scratch notes
+ideas.md
