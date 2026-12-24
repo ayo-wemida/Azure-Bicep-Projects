@@ -17,8 +17,8 @@ First we will build a virtual network consisting of two subnets. The idea is to 
 |   ├── Azure Subscription
 |   |   ├── Resource Group
 |   |   |   ├── VNET
-|   |   |   ├── HR Subnet
-|   |   |   └── Accounting Subnet
+|   |   |   |   ├── HR Subnet
+|   |   |   |   └── Accounting Subnet
 ```
 
 ## Architecture diagram
