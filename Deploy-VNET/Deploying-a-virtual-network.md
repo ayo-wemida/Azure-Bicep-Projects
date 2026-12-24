@@ -23,7 +23,7 @@ First we will build a virtual network consisting of two subnets. The idea is to 
 
 ## Architecture diagram
 
-![Network Layout](../images/Azure-Company-VNET.svg)
+![Network Layout](../images/Azure-Company-VNET.drawio.png)
 
 
 ** Note as you build the vnet.bicep file, azure cli compiles the bicep file and creates a corresponding ARM template name.json file when you run the bicep build as shown below
